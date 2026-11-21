@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20T18:42+01:00",
+ "updated": "2026-11-21T21:49+01:00",
  "matches": [
   {
    "g": 1,
@@ -376,7 +376,29 @@
    "b": "Camaleonte Brandizzo",
    "venue": "Impianto Sportivo Luini",
    "city": "Torino",
-   "q": "Impianto Sportivo Luini , Via luini 170, Torino"
+   "q": "Impianto Sportivo Luini , Via luini 170, Torino",
+   "score": [
+    3,
+    1
+   ],
+   "sets": [
+    [
+     23,
+     25
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     25,
+     22
+    ]
+   ]
   },
   {
    "g": 4,
