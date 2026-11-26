@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22T23:23+01:00",
+ "updated": "2026-11-26T16:38+01:00",
  "matches": [
   {
    "g": 1,
@@ -440,7 +440,25 @@
    "b": "Caselette Volley",
    "venue": "Palestra Palazzeschi",
    "city": "Torino",
-   "q": "Palestra Palazzeschi - Scuola Media Statale Aldo Palazzeschi, Torino"
+   "q": "Palestra Palazzeschi - Scuola Media Statale Aldo Palazzeschi, Torino",
+   "score": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     25,
+     19
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     25,
+     17
+    ]
+   ]
   },
   {
    "g": 4,
@@ -450,7 +468,29 @@
    "b": "PGS Pianezza",
    "venue": "Via Nicolao Cena,2",
    "city": "Brandizzo",
-   "q": "via Nicolao Cena,2 Brandizzo"
+   "q": "via Nicolao Cena,2 Brandizzo",
+   "score": [
+    3,
+    1
+   ],
+   "sets": [
+    [
+     22,
+     25
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     25,
+     15
+    ]
+   ]
   },
   {
    "g": 13,
