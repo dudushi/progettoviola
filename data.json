@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T16:38+01:00",
+ "updated": "2026-11-27T19:49+01:00",
  "matches": [
   {
    "g": 1,
@@ -500,7 +500,33 @@
    "b": "ASD Ecosportorino Dark",
    "venue": "Scuola Vivaldi",
    "city": "Torino",
-   "q": "Scuola Vivaldi - Via Casteldelfino, 24, Torino"
+   "q": "Scuola Vivaldi - Via Casteldelfino, 24, Torino",
+   "score": [
+    3,
+    2
+   ],
+   "sets": [
+    [
+     25,
+     12
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     15,
+     10
+    ]
+   ]
   },
   {
    "g": 4,
@@ -510,7 +536,25 @@
    "b": "Icaro M1",
    "venue": "Pal.Comunale",
    "city": "Borgone di Susa",
-   "q": "Pal.Comunale - Via Bobba Guido, 41 - Borgone di Susa"
+   "q": "Pal.Comunale - Via Bobba Guido, 41 - Borgone di Susa",
+   "score": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     25,
+     21
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     25,
+     23
+    ]
+   ]
   },
   {
    "g": 5,
