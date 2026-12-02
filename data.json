@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T19:49+01:00",
+ "updated": "2026-12-02T05:08+01:00",
  "matches": [
   {
    "g": 1,
@@ -564,7 +564,33 @@
    "b": "Maschile B Linnaeus",
    "venue": "Pal. Papa Giovanni XXIII",
    "city": "Pianezza",
-   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza"
+   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza",
+   "score": [
+    2,
+    3
+   ],
+   "sets": [
+    [
+     16,
+     25
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     8,
+     25
+    ],
+    [
+     6,
+     15
+    ]
+   ]
   },
   {
    "g": 14,
