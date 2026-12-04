@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:28+01:00",
+ "updated": "2026-12-04T15:04+01:00",
  "matches": [
   {
    "g": 1,
@@ -628,7 +628,29 @@
    "b": "Kubo Volley",
    "venue": "Scuola Vivaldi",
    "city": "Torino",
-   "q": "Scuola Vivaldi - Via Casteldelfino, 24, Torino"
+   "q": "Scuola Vivaldi - Via Casteldelfino, 24, Torino",
+   "score": [
+    3,
+    1
+   ],
+   "sets": [
+    [
+     25,
+     17
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     12
+    ]
+   ]
   },
   {
    "g": 5,
@@ -638,7 +660,25 @@
    "b": "Kolbe",
    "venue": "Istituto Comprensivo",
    "city": "Caselette",
-   "q": "Istituto Comprensivo - Strada Contessa, 90 - Caselette"
+   "q": "Istituto Comprensivo - Strada Contessa, 90 - Caselette",
+   "score": [
+    0,
+    3
+   ],
+   "sets": [
+    [
+     17,
+     25
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     23,
+     25
+    ]
+   ]
   },
   {
    "g": 6,
