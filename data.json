@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:08+01:00",
+ "updated": "2026-12-04T06:28+01:00",
  "matches": [
   {
    "g": 1,
@@ -600,7 +600,25 @@
    "b": "Polisport Nuncas",
    "venue": "Via Nicolao Cena,2",
    "city": "Brandizzo",
-   "q": "via Nicolao Cena,2 Brandizzo"
+   "q": "via Nicolao Cena,2 Brandizzo",
+   "score": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     25,
+     21
+    ]
+   ]
   },
   {
    "g": 5,
@@ -621,16 +639,6 @@
    "venue": "Istituto Comprensivo",
    "city": "Caselette",
    "q": "Istituto Comprensivo - Strada Contessa, 90 - Caselette"
-  },
-  {
-   "g": 5,
-   "n": 611122,
-   "t": "2026-12-04T20:30:00+01:00",
-   "a": "Icaro M1",
-   "b": "ASD Ecosportorino Dark",
-   "venue": "Impianto Sportivo Luini",
-   "city": "Torino",
-   "q": "Impianto Sportivo Luini , Via luini 170, Torino"
   },
   {
    "g": 6,
@@ -729,6 +737,16 @@
    "t": "2026-12-18T20:30:00+01:00",
    "a": "Icaro M1",
    "b": "Kubo Volley",
+   "venue": "Impianto Sportivo Luini",
+   "city": "Torino",
+   "q": "Impianto Sportivo Luini , Via luini 170, Torino"
+  },
+  {
+   "g": 5,
+   "n": 611122,
+   "t": "2026-12-22T20:45:00+01:00",
+   "a": "Icaro M1",
+   "b": "ASD Ecosportorino Dark",
    "venue": "Impianto Sportivo Luini",
    "city": "Torino",
    "q": "Impianto Sportivo Luini , Via luini 170, Torino"
