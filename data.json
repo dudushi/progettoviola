@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:04+01:00",
+ "updated": "2026-12-10T00:12+01:00",
  "matches": [
   {
    "g": 1,
@@ -711,16 +711,6 @@
    "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza"
   },
   {
-   "g": 6,
-   "n": 611128,
-   "t": "2026-12-10T21:30:00+01:00",
-   "a": "Maschile B Linnaeus",
-   "b": "Polisport Nuncas",
-   "venue": "Pal.Comunale",
-   "city": "Borgone di Susa",
-   "q": "Pal.Comunale - Via Bobba Guido, 41 - Borgone di Susa"
-  },
-  {
    "g": 7,
    "n": 611135,
    "t": "2026-12-13T18:00:00+01:00",
@@ -1374,6 +1364,18 @@
    "venue": "Palestra Palazzeschi",
    "city": "Torino",
    "q": "Palestra Palazzeschi - Scuola Media Statale Aldo Palazzeschi, Torino"
+  },
+  {
+   "g": 6,
+   "n": 611128,
+   "t": null,
+   "a": "Maschile B Linnaeus",
+   "b": "Polisport Nuncas",
+   "venue": "Pal.Comunale",
+   "city": "Borgone di Susa",
+   "q": "Pal.Comunale - Via Bobba Guido, 41 - Borgone di Susa",
+   "postponed": true,
+   "note": "Da definire"
   }
  ]
 }
