@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:12+01:00",
+ "updated": "2026-12-10T12:27+01:00",
  "matches": [
   {
    "g": 1,
@@ -688,7 +688,25 @@
    "b": "Caselette Volley",
    "venue": "Via Nicolao Cena,2",
    "city": "Brandizzo",
-   "q": "via Nicolao Cena,2 Brandizzo"
+   "q": "via Nicolao Cena,2 Brandizzo",
+   "score": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     25,
+     9
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     25,
+     19
+    ]
+   ]
   },
   {
    "g": 6,
