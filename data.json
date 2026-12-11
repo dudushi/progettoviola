@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:27+01:00",
+ "updated": "2026-12-11T22:46+01:00",
  "matches": [
   {
    "g": 1,
@@ -716,17 +716,25 @@
    "b": "Icaro M1",
    "venue": "Scuola Vivaldi",
    "city": "Torino",
-   "q": "Scuola Vivaldi - Via Casteldelfino, 24, Torino"
-  },
-  {
-   "g": 15,
-   "n": 611174,
-   "t": "2026-12-10T21:00:00+01:00",
-   "a": "PGS Pianezza",
-   "b": "ASD Ecosportorino Dark",
-   "venue": "Pal. Papa Giovanni XXIII",
-   "city": "Pianezza",
-   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza"
+   "q": "Scuola Vivaldi - Via Casteldelfino, 24, Torino",
+   "score": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     25,
+     17
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     21
+    ]
+   ]
   },
   {
    "g": 7,
@@ -1394,6 +1402,18 @@
    "q": "Pal.Comunale - Via Bobba Guido, 41 - Borgone di Susa",
    "postponed": true,
    "note": "Da definire"
+  },
+  {
+   "g": 15,
+   "n": 611174,
+   "t": null,
+   "a": "PGS Pianezza",
+   "b": "ASD Ecosportorino Dark",
+   "venue": "Pal. Papa Giovanni XXIII",
+   "city": "Pianezza",
+   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza",
+   "postponed": true,
+   "note": "Rinviata x mancanza GDG"
   }
  ]
 }
