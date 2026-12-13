@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:46+01:00",
+ "updated": "2026-12-13T20:24+01:00",
  "matches": [
   {
    "g": 1,
@@ -744,7 +744,29 @@
    "b": "Camaleonte Brandizzo",
    "venue": "Pal. Aprica",
    "city": "Torino",
-   "q": "Pal. Aprica Via Bard, 39 Torino"
+   "q": "Pal. Aprica Via Bard, 39 Torino",
+   "score": [
+    3,
+    1
+   ],
+   "sets": [
+    [
+     25,
+     23
+    ],
+    [
+     27,
+     25
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     25,
+     20
+    ]
+   ]
   },
   {
    "g": 7,
