@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:32+01:00",
+ "updated": "2026-12-16T15:03+01:00",
  "matches": [
   {
    "g": 1,
@@ -842,6 +842,17 @@
    "q": "Impianto Sportivo Luini , Via luini 170, Torino"
   },
   {
+   "g": 6,
+   "n": 611129,
+   "t": "2026-12-21T21:00:00+01:00",
+   "a": "ASD Ecosportorino Dark",
+   "b": "PGS Pianezza",
+   "venue": "Pal. Cecchi",
+   "city": "Torino",
+   "q": "Pal. Cecchi - Via A. Cecchi, 14, Torino",
+   "note": "Ammessi solo tesserati"
+  },
+  {
    "g": 5,
    "n": 611122,
    "t": "2026-12-22T20:45:00+01:00",
@@ -1231,15 +1242,14 @@
    "q": "Pal. Aprica Via Bard, 39 Torino"
   },
   {
-   "g": 6,
-   "n": 611129,
-   "t": "2027-03-09T21:00:00+01:00",
-   "a": "ASD Ecosportorino Dark",
-   "b": "PGS Pianezza",
-   "venue": "Pal. Cecchi",
-   "city": "Torino",
-   "q": "Pal. Cecchi - Via A. Cecchi, 14, Torino",
-   "note": "Ammessi solo tesserati"
+   "g": 15,
+   "n": 611174,
+   "t": "2027-03-08T21:00:00+01:00",
+   "a": "PGS Pianezza",
+   "b": "ASD Ecosportorino Dark",
+   "venue": "Pal. Papa Giovanni XXIII",
+   "city": "Pianezza",
+   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza"
   },
   {
    "g": 15,
@@ -1446,18 +1456,6 @@
    "q": "Pal.Comunale - Via Bobba Guido, 41 - Borgone di Susa",
    "postponed": true,
    "note": "Da definire"
-  },
-  {
-   "g": 15,
-   "n": 611174,
-   "t": null,
-   "a": "PGS Pianezza",
-   "b": "ASD Ecosportorino Dark",
-   "venue": "Pal. Papa Giovanni XXIII",
-   "city": "Pianezza",
-   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza",
-   "postponed": true,
-   "note": "Rinviata x mancanza GDG"
   }
  ]
 }
