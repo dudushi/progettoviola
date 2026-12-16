@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:24+01:00",
+ "updated": "2026-12-16T03:32+01:00",
  "matches": [
   {
    "g": 1,
@@ -776,7 +776,29 @@
    "b": "Ecosport Purple",
    "venue": "Pal. Papa Giovanni XXIII",
    "city": "Pianezza",
-   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza"
+   "q": "Pal. Papa Giovanni XXIII - Via A. Manzoni 7, Pianezza",
+   "score": [
+    3,
+    1
+   ],
+   "sets": [
+    [
+     25,
+     17
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     25,
+     19
+    ]
+   ]
   },
   {
    "g": 7,
