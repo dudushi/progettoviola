@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:03+01:00",
+ "updated": "2026-12-18T00:48+01:00",
  "matches": [
   {
    "g": 1,
@@ -829,7 +829,29 @@
    "b": "Maschile B Linnaeus",
    "venue": "Istituto Comprensivo",
    "city": "Caselette",
-   "q": "Istituto Comprensivo - Strada Contessa, 90 - Caselette"
+   "q": "Istituto Comprensivo - Strada Contessa, 90 - Caselette",
+   "score": [
+    1,
+    3
+   ],
+   "sets": [
+    [
+     22,
+     25
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     23,
+     25
+    ]
+   ]
   },
   {
    "g": 7,
